@@ -1,0 +1,15 @@
+{
+  "name": "Monitor Bolsa",
+  "short_name": "Monitor Bolsa",
+  "start_url": "/web/Finanzas/index.html",
+  "display": "standalone",
+  "background_color": "#0e1117",
+  "theme_color": "#0e1117",
+  "icons": [
+    {
+      "src": "icono-bolsa.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
