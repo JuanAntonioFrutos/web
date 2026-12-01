@@ -7,7 +7,7 @@
   "theme_color": "#0e1117",
   "icons": [
     {
-      "src": "icono-bolsa.png",
+      "src": "icono.png",
       "sizes": "512x512",
       "type": "image/png"
     }
